@@ -41,21 +41,21 @@ export const Terms: React.FC = () => {
             <section className="space-y-2">
               <h2 className="text-lg font-serif font-semibold text-charcoal">1. Pre-Launch Exhibition & Concept Models</h2>
               <p>
-                The five signature fragrance flacons showcased on this portal are presented as pre-launch exhibition concepts. Final bottle decorations, secondary carton finishes, and commercial availability are confirmed directly through signed purchase agreements and licensed regional retail distributions.
+                The five signature fragrance flacons showcased on this portal are presented as pre-launch exhibition concepts. This website is for information only. It does not sell products or accept orders or reservations.
               </p>
             </section>
 
             <section className="space-y-2">
               <h2 className="text-lg font-serif font-semibold text-charcoal">2. Contract Manufacturing Protocols</h2>
               <p>
-                Private label and OEM manufacturing agreements are executed under definitive supply agreements establishing batch volume commitments (Minimum Order Quantity), ingredient safety dossier specifications (IFRA standards), quality release criteria, and delivery timelines.
+                Descriptions of private label and manufacturing services are general information and do not form an offer or a contract.
               </p>
             </section>
 
             <section className="space-y-2">
               <h2 className="text-lg font-serif font-semibold text-charcoal">3. Intellectual Property</h2>
               <p>
-                The VK Perfumes brand, crowned monogram, typography, and original bottle silhouette geometries are the exclusive intellectual property of {COMPANY_INFO.legalName}. Client custom formulation IP rights are transferred upon fulfillment of commercial terms as stipulated in bilateral contracts.
+                The VK Perfumes brand, crowned monogram, typography, and original bottle silhouette geometries are the exclusive intellectual property of {COMPANY_INFO.legalName}. 
               </p>
             </section>
           </div>

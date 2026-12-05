@@ -185,10 +185,10 @@ export const Process: React.FC = () => {
 
         <div className="mt-16 text-center">
           <Link
-            to="/contact?type=private-label"
+            to="/contact"
             className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-widest font-semibold hover:bg-gold transition-colors shadow-luxury"
           >
-            <span>Commission a Production Batch</span>
+            <span>Contact Us</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

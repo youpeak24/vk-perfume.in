@@ -51,16 +51,6 @@ export const FRAGRANCES: Fragrance[] = [
     launchStatus: 'Upcoming Launch Showcase — Exclusive Preview',
     concentration: 'Extrait de Parfum (28% Concentration)',
     targetProfile: 'Bold presence for formal evenings, collectors, and distinguished signatures',
-    price: {
-      inr: 14500,
-      formatted: '₹14,500',
-      volume: '100ml / 3.4 FL. OZ.',
-      sizes: {
-        ml50: { inr: 8500, formatted: '₹8,500' },
-        ml100: { inr: 14500, formatted: '₹14,500' }
-      },
-      editionNote: 'Pre-Launch Preview Edition • Hand-Numbered Flacons'
-    }
   },
   {
     id: 'vk-02',
@@ -112,16 +102,6 @@ export const FRAGRANCES: Fragrance[] = [
     launchStatus: 'Upcoming Launch Showcase — Exclusive Preview',
     concentration: 'Eau de Parfum Intense (24% Concentration)',
     targetProfile: 'Effortless daytime sophistication, bridal celebrations, and luminous signature scent seekers',
-    price: {
-      inr: 11500,
-      formatted: '₹11,500',
-      volume: '100ml / 3.4 FL. OZ.',
-      sizes: {
-        ml50: { inr: 6800, formatted: '₹6,800' },
-        ml100: { inr: 11500, formatted: '₹11,500' }
-      },
-      editionNote: 'Pre-Launch Preview Edition • Hand-Numbered Flacons'
-    }
   },
   {
     id: 'vk-03',
@@ -173,16 +153,6 @@ export const FRAGRANCES: Fragrance[] = [
     launchStatus: 'Upcoming Launch Showcase — Exclusive Preview',
     concentration: 'Eau de Parfum (20% Concentration)',
     targetProfile: 'Modern professionals, summer luxury wear, and seekers of clean coastal serenity',
-    price: {
-      inr: 9500,
-      formatted: '₹9,500',
-      volume: '100ml / 3.4 FL. OZ.',
-      sizes: {
-        ml50: { inr: 5500, formatted: '₹5,500' },
-        ml100: { inr: 9500, formatted: '₹9,500' }
-      },
-      editionNote: 'Pre-Launch Preview Edition • Hand-Numbered Flacons'
-    }
   },
   {
     id: 'vk-04',
@@ -234,16 +204,6 @@ export const FRAGRANCES: Fragrance[] = [
     launchStatus: 'Upcoming Launch Showcase — Exclusive Preview',
     concentration: 'Eau de Parfum (22% Concentration)',
     targetProfile: 'Daytime vibrancy, creative leadership, warm weather distinction',
-    price: {
-      inr: 8800,
-      formatted: '₹8,800',
-      volume: '100ml / 3.4 FL. OZ.',
-      sizes: {
-        ml50: { inr: 5200, formatted: '₹5,200' },
-        ml100: { inr: 8800, formatted: '₹8,800' }
-      },
-      editionNote: 'Pre-Launch Preview Edition • Hand-Numbered Flacons'
-    }
   },
   {
     id: 'vk-05',
@@ -295,15 +255,5 @@ export const FRAGRANCES: Fragrance[] = [
     launchStatus: 'Upcoming Launch Showcase — Exclusive Preview',
     concentration: 'Extrait de Parfum (30% Concentration)',
     targetProfile: 'Sensual winter evenings, gourmand connoisseurs, intimate gatherings',
-    price: {
-      inr: 13200,
-      formatted: '₹13,200',
-      volume: '100ml / 3.4 FL. OZ.',
-      sizes: {
-        ml50: { inr: 7800, formatted: '₹7,800' },
-        ml100: { inr: 13200, formatted: '₹13,200' }
-      },
-      editionNote: 'Pre-Launch Preview Edition • Hand-Numbered Flacons'
-    }
   }
 ];

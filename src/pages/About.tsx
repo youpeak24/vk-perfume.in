@@ -163,10 +163,10 @@ export const About: React.FC = () => {
         </p>
         <div className="flex flex-wrap justify-center gap-4 pt-2">
           <Link
-            to="/contact?type=private-label"
+            to="/contact"
             className="px-8 py-3.5 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-widest font-semibold hover:bg-gold transition-colors"
           >
-            Initiate Corporate Enquiry
+            Contact Us
           </Link>
           <Link
             to="/manufacturing"

@@ -119,14 +119,14 @@ export const Manufacturing: React.FC = () => {
           Ready to Scale Your Fragrance Production?
         </h2>
         <p className="text-sm text-charcoal-light font-light max-w-xl mx-auto leading-relaxed">
-          Discuss technical batch requirements, minimum order quantities, and custom packaging timelines with our senior technical production director.
+          Learn about batch planning, custom packaging and production timelines.
         </p>
         <div className="flex flex-wrap justify-center gap-4 pt-2">
           <Link
-            to="/contact?type=private-label"
+            to="/contact"
             className="px-8 py-3.5 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-widest font-semibold hover:bg-gold transition-colors"
           >
-            Request Manufacturing Consultation
+            Contact Us
           </Link>
           <Link
             to="/private-label"

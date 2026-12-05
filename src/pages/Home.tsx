@@ -189,7 +189,7 @@ export const Home: React.FC = () => {
                   {FRAGRANCES[heroActiveFragrance].subtitle}
                 </div>
                 <div className="text-base font-serif font-medium text-charcoal">
-                  {FRAGRANCES[heroActiveFragrance].name} • <span className="font-semibold text-gold-dark">{FRAGRANCES[heroActiveFragrance].price.formatted}</span>
+                  {FRAGRANCES[heroActiveFragrance].name}
                 </div>
               </div>
             </motion.div>
@@ -509,7 +509,7 @@ export const Home: React.FC = () => {
                 We are preparing to introduce our five signature fragrance collections across Tamil Nadu. Celebrating local botanical treasures—from Madurai's dawn-harvested Malligai to Pollachi's sun-cured vanilla—this launch marks the rebirth of South Indian luxury perfumery on the international stage.
               </p>
 
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-ivory-100/10">
+              <div className="grid grid-cols-3 gap-4 py-4 border-y border-ivory-100/10">
                 <div>
                   <div className="font-serif text-2xl text-brand-aqua font-semibold">Chennai</div>
                   <div className="text-[10px] uppercase text-ivory-300/80 tracking-wider">Preview Salon</div>
@@ -522,10 +522,6 @@ export const Home: React.FC = () => {
                   <div className="font-serif text-2xl text-brand-aqua font-semibold">Madurai</div>
                   <div className="text-[10px] uppercase text-ivory-300/80 tracking-wider">Heritage Origin</div>
                 </div>
-                <div>
-                  <div className="font-serif text-2xl text-brand-aqua font-semibold">Online</div>
-                  <div className="text-[10px] uppercase text-ivory-300/80 tracking-wider">VIP Priority Allocation</div>
-                </div>
               </div>
 
               <div className="pt-2">
@@ -533,7 +529,7 @@ export const Home: React.FC = () => {
                   to="/upcoming-launch"
                   className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-brand-teal text-pure text-xs uppercase tracking-widest font-semibold hover:bg-brand-emerald transition-colors duration-300 shadow-teal-glow"
                 >
-                  <span>Reserve Launch Showcase Invitation</span>
+                  <span>View Launch Showcase</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -597,10 +593,10 @@ export const Home: React.FC = () => {
 
             <div className="lg:col-span-4 flex flex-col gap-3 justify-center">
               <Link
-                to="/contact?type=private-label"
+                to="/contact"
                 className="inline-flex items-center justify-center gap-2 py-4 px-6 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-widest font-semibold hover:bg-gold transition-colors text-center shadow-md"
               >
-                <span>Initiate B2B Project</span>
+                <span>Contact Us</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
               <Link

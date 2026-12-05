@@ -13,13 +13,8 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     category: 'Private Label',
-    question: 'What is the minimum order quantity (MOQ) for private-label perfume manufacturing?',
-    answer: 'For fully customized turn-key bespoke fragrance creations (custom tooling, custom juice formulation, bespoke packaging), our typical production run starts at 1,000 units per SKU. For boutique clients utilizing existing catalog flacons with custom silkscreening and luxury box finishing, trial runs from 500 units may be evaluated.'
-  },
-  {
-    category: 'Private Label',
     question: 'Can you formulate custom proprietary fragrances tailored to our brand?',
-    answer: 'Yes. Our private-label OEM service includes an initial olfactive brief, iterative laboratory accords, GC-MS testing, IFRA safety certificates, stability trials, and complete intellectual ownership transfer of the formulated juice once commercial contracts are executed.'
+    answer: 'Yes. Our private-label OEM service includes an initial olfactive brief, iterative laboratory accords, GC-MS testing, IFRA safety certificates, and stability trials.'
   },
   {
     category: 'Fragrances',
@@ -28,8 +23,8 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     category: 'Launch & Distribution',
-    question: 'When will the five signature perfumes become available for purchase in Tamil Nadu?',
-    answer: 'The five collections are in final pre-launch showcase. Official release dates, exclusive boutique retail partners across Chennai, Coimbatore, Madurai, and online VIP reservations will be announced directly to our registered launch mailing list.'
+    question: 'Are the five signature perfumes on sale?',
+    answer: 'No. The five collections are presented as a pre-launch showcase. This website is for information only and does not sell products or take reservations.'
   },
   {
     category: 'Quality & Standards',

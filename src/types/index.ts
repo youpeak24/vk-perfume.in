@@ -54,16 +54,6 @@ export interface Fragrance {
   launchStatus: string;
   concentration: string;
   targetProfile: string;
-  price: {
-    inr: number;
-    formatted: string;
-    volume: string;
-    sizes: {
-      ml50: { inr: number; formatted: string };
-      ml100: { inr: number; formatted: string };
-    };
-    editionNote?: string;
-  };
 }
 
 export interface ManufacturingProcessStep {

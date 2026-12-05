@@ -211,11 +211,11 @@ export const BottlePackagingViewer: React.FC = () => {
 
           <div className="pt-2">
             <a
-              href="/contact?type=private-label"
+              href="/contact"
               className="group inline-flex items-center justify-center gap-2 w-full py-3.5 rounded-full bg-charcoal text-ivory-100 text-sm font-medium tracking-wide hover:bg-gold transition-colors duration-300"
             >
               <Sparkles className="w-4 h-4 text-gold-light group-hover:text-pure transition-colors" />
-              <span>Inquire for Custom Private Label Tooling</span>
+              <span>Contact Us</span>
             </a>
           </div>
         </div>

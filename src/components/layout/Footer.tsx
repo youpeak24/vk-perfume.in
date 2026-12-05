@@ -1,23 +1,12 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, Check, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { COMPANY_INFO } from '../../data/company';
 import { FRAGRANCES } from '../../data/fragrances';
 
 const CURRENT_YEAR = new Date().getFullYear();
 
 export const Footer: React.FC = () => {
-  const [email, setEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
-
-  const handleSubscribe = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (email && email.includes('@')) {
-      setSubscribed(true);
-      setEmail('');
-    }
-  };
-
   return (
     <footer className="bg-ivory-200/90 border-t border-champagne/60 text-charcoal pt-20 pb-12 relative overflow-hidden">
       <div className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[#B9B52A] via-[#02A262] to-[#2CEEEC] opacity-90" />
@@ -28,7 +17,7 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Top Hero Brand Section of Footer */}
         <div className="pb-16 border-b border-champagne/60 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-7 space-y-4">
+          <div className="lg:col-span-12 space-y-4">
             <div className="flex items-center gap-4">
               <img loading="lazy" decoding="async"
                 src={COMPANY_INFO.monogramAsset}
@@ -49,46 +38,6 @@ export const Footer: React.FC = () => {
             <p className="text-sm text-charcoal/80 max-w-xl font-light leading-relaxed">
               Synthesizing the ancient botanical soul of Southern India with modern international extraction science. Specialized in custom formulation, cleanroom maceration, and luxury private label manufacturing.
             </p>
-          </div>
-
-          {/* Launch VIP Registration in Footer */}
-          <div className="lg:col-span-5 bg-white/90 p-6 rounded-2xl border border-champagne/60 shadow-xs">
-            <div className="flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-gold mb-2">
-              <Sparkles className="w-3.5 h-3.5 text-gold" />
-              <span>Tamil Nadu Launch Showcase</span>
-            </div>
-            <h4 className="font-serif text-lg font-medium text-charcoal">
-              Be the First to Experience the Five Collections
-            </h4>
-            <p className="text-xs text-charcoal-light mt-1 mb-4">
-              Receive private invitations to our launch showcase and olfactive sampling sessions across Tamil Nadu.
-            </p>
-
-            {subscribed ? (
-              <div className="flex items-center gap-2 p-3 bg-botanical/15 text-botanical-dark rounded-xl text-xs font-medium">
-                <Check className="w-4 h-4 text-botanical-dark" />
-                <span>Thank you. Your email has been added to our exclusive preview registry.</span>
-              </div>
-            ) : (
-              <form onSubmit={handleSubscribe} className="flex gap-2">
-                <div className="relative flex-1">
-                  <input
-                    type="email"
-                    required
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    placeholder="Enter your email address"
-                    className="w-full px-4 py-2.5 rounded-xl bg-ivory-50 border border-champagne text-xs text-charcoal placeholder:text-charcoal/40 focus:outline-none focus:border-gold transition-colors"
-                  />
-                </div>
-                <button
-                  type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-charcoal text-ivory-100 text-xs font-medium hover:bg-gold transition-colors duration-300 shrink-0"
-                >
-                  Join Preview
-                </button>
-              </form>
-            )}
           </div>
         </div>
 
@@ -139,7 +88,6 @@ export const Footer: React.FC = () => {
               <li><Link to="/private-label" className="hover:text-gold transition-colors">Private Label & OEM</Link></li>
               <li><Link to="/packaging" className="hover:text-gold transition-colors">Bespoke Flacons & Boxes</Link></li>
               <li><Link to="/manufacturing#compliance" className="hover:text-gold transition-colors">IFRA & GMP Standards</Link></li>
-              <li><Link to="/contact?type=wholesale" className="hover:text-gold transition-colors">Wholesale Partnerships</Link></li>
               <li><Link to="/faq" className="hover:text-gold transition-colors">Manufacturing FAQ</Link></li>
             </ul>
           </div>
@@ -166,7 +114,7 @@ export const Footer: React.FC = () => {
           {/* Col 5: Connect */}
           <div className="col-span-2 md:col-span-4 lg:col-span-1 space-y-4">
             <div className="text-xs font-semibold uppercase tracking-widest text-charcoal">
-              Direct Inquiries
+              Contact
             </div>
             <div className="text-xs text-charcoal/70 space-y-2">
               <p>Email: <a href={`mailto:${COMPANY_INFO.contact.email}`} className="text-charcoal hover:text-gold transition-colors font-medium">{COMPANY_INFO.contact.email}</a></p>
@@ -179,7 +127,7 @@ export const Footer: React.FC = () => {
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-champagne bg-white text-charcoal text-xs font-medium hover:border-gold hover:text-gold transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5 text-gold" />
-                  <span>Send Direct Message</span>
+                  <span>Contact Details</span>
                 </Link>
               </div>
             </div>

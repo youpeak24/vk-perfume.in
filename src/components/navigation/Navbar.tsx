@@ -199,10 +199,10 @@ export const Navbar: React.FC = () => {
             {/* Desktop Action CTA Button — Guaranteed Safe Width & Position */}
             <div className="hidden lg:flex items-center shrink-0">
               <Link
-                to="/contact?type=private-label"
+                to="/contact"
                 className="inline-flex items-center gap-1.5 xl:gap-2 px-3.5 xl:px-4 2xl:px-5 py-2 xl:py-2.5 rounded-full bg-charcoal text-ivory-100 text-[10px] xl:text-[11px] uppercase tracking-[0.14em] xl:tracking-[0.16em] font-medium hover:bg-gold transition-all duration-300 shadow-xs whitespace-nowrap shrink-0 group"
               >
-                <span>B2B Inquiries</span>
+                <span>Contact</span>
                 <ArrowRight className="w-3 h-3 xl:w-3.5 xl:h-3.5 transition-transform group-hover:translate-x-0.5 shrink-0" />
               </Link>
             </div>
@@ -213,7 +213,7 @@ export const Navbar: React.FC = () => {
                 to="/contact"
                 className="px-3 py-1.5 rounded-full bg-charcoal text-ivory-100 text-[11px] font-medium whitespace-nowrap"
               >
-                Inquire
+                Contact
               </Link>
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -308,11 +308,11 @@ export const Navbar: React.FC = () => {
               {/* Bottom Mobile Inquiries Button */}
               <div className="pt-4 border-t border-champagne/40">
                 <Link
-                  to="/contact?type=private-label"
+                  to="/contact"
                   className="group flex items-center justify-center gap-2 w-full py-3.5 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-widest font-medium hover:bg-gold transition-colors"
                 >
                   <Sparkles className="w-4 h-4 text-gold-light group-hover:text-pure transition-colors" />
-                  <span>Private Label & B2B Inquiries</span>
+                  <span>Contact Us</span>
                 </Link>
               </div>
             </div>

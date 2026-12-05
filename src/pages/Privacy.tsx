@@ -41,7 +41,7 @@ export const Privacy: React.FC = () => {
             <section className="space-y-2">
               <h2 className="text-lg font-serif font-semibold text-charcoal">1. Information Collection & Purpose</h2>
               <p>
-                {COMPANY_INFO.legalName} ("VK Perfumes", "we", "us") collects personal and commercial contact data submitted voluntarily via our website forms (including VIP Launch Registry, B2B Private Label Inquiries, and Wholesale Inquiries). This data is strictly utilized to process project briefs, dispatch event allocations, and provide client correspondence.
+                {COMPANY_INFO.legalName} ("VK Perfumes", "we", "us") does not collect personal data through this website: it has no forms, accounts or payments. If you email or call us, the details you share are used only to respond to you.
               </p>
             </section>
 
@@ -53,16 +53,16 @@ export const Privacy: React.FC = () => {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-lg font-serif font-semibold text-charcoal">3. Non-Disclosure & Data Security</h2>
+              <h2 className="text-lg font-serif font-semibold text-charcoal">3. Data Security</h2>
               <p>
-                We do not sell, rent, or lease client information to commercial brokers. Technical data submitted through digital portals is protected by enterprise transport-layer encryption.
+                We do not sell, rent, or lease client information to commercial brokers. 
               </p>
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-lg font-serif font-semibold text-charcoal">4. Corporate Governance & Inquiries</h2>
+              <h2 className="text-lg font-serif font-semibold text-charcoal">4. Contact</h2>
               <p>
-                For questions regarding data processing or to request removal from our preview distribution registry, please contact our administrative desk at <a href={`mailto:${COMPANY_INFO.contact.email}`} className="text-gold font-medium underline">{COMPANY_INFO.contact.email}</a>.
+                For questions regarding data processing or to ask about information you have shared with us, please contact our administrative desk at <a href={`mailto:${COMPANY_INFO.contact.email}`} className="text-gold font-medium underline">{COMPANY_INFO.contact.email}</a>.
               </p>
             </section>
           </div>

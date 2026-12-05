@@ -1,10 +1,8 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import {
   ArrowLeft,
-  ArrowRight,
-  Check,
-  Calendar
+  ArrowRight
 } from 'lucide-react';
 import { SEO } from '../components/ui/SEO';
 import { PageBackground, type BackgroundAnimationVariant } from '../components/animations/PageBackground';
@@ -16,9 +14,6 @@ import { FRAGRANCES } from '../data/fragrances';
 
 export const FragranceDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const [waitlistEmail, setWaitlistEmail] = useState('');
-  const [waitlistSubmitted, setWaitlistSubmitted] = useState(false);
-  const [selectedSize, setSelectedSize] = useState<'ml50' | 'ml100'>('ml100');
 
   const fragrance = FRAGRANCES.find((f) => f.slug === slug);
 
@@ -42,14 +37,6 @@ export const FragranceDetail: React.FC = () => {
 
   // Related fragrances (other 2 fragrances)
   const relatedFragrances = FRAGRANCES.filter((f) => f.id !== fragrance.id).slice(0, 2);
-
-  const handleWaitlistSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (waitlistEmail && waitlistEmail.includes('@')) {
-      setWaitlistSubmitted(true);
-      setWaitlistEmail('');
-    }
-  };
 
   return (
     <div className="pt-24 pb-24 overflow-hidden transition-colors duration-700" style={{ backgroundColor: fragrance.colors.bgLight }}>
@@ -127,54 +114,6 @@ export const FragranceDetail: React.FC = () => {
               {fragrance.story}
             </p>
 
-            {/* Price in Rupees & Flacon Size Selector */}
-            <div className="p-6 rounded-2xl bg-white/90 border border-champagne shadow-luxury space-y-4">
-              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
-                <div>
-                  <span className="text-[10px] uppercase tracking-widest font-semibold text-gold block">
-                    Launch Edition Price (INR)
-                  </span>
-                  <div className="flex items-baseline gap-2 mt-1">
-                    <span className="text-3xl sm:text-4xl font-serif font-semibold text-charcoal tracking-tight">
-                      {fragrance.price.sizes[selectedSize].formatted}
-                    </span>
-                    <span className="text-xs text-charcoal/60 font-light">
-                      (Inclusive of all taxes)
-                    </span>
-                  </div>
-                </div>
-
-                {/* Size Selector Tabs */}
-                <div className="flex items-center gap-1.5 bg-ivory-100 p-1 rounded-full border border-champagne/60 self-start sm:self-auto">
-                  <button
-                    onClick={() => setSelectedSize('ml100')}
-                    className={`px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all ${
-                      selectedSize === 'ml100'
-                        ? 'bg-charcoal text-ivory-100 shadow-xs'
-                        : 'text-charcoal-light hover:text-charcoal'
-                    }`}
-                  >
-                    100 ML • {fragrance.price.sizes.ml100.formatted}
-                  </button>
-                  <button
-                    onClick={() => setSelectedSize('ml50')}
-                    className={`px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all ${
-                      selectedSize === 'ml50'
-                        ? 'bg-charcoal text-ivory-100 shadow-xs'
-                        : 'text-charcoal-light hover:text-charcoal'
-                    }`}
-                  >
-                    50 ML • {fragrance.price.sizes.ml50.formatted}
-                  </button>
-                </div>
-              </div>
-
-              <div className="text-[11px] text-charcoal/70 pt-2 border-t border-champagne/40 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                <span>✦ Pre-Launch Limited Allocation • Tamil Nadu Preview</span>
-                <span>✦ Complimentary Insured Dispatch Across India</span>
-              </div>
-            </div>
-
             {/* Fragrance Specifications Matrix */}
             <div className="grid grid-cols-2 gap-4 py-4 border-y border-champagne/60 text-xs">
               <div>
@@ -193,41 +132,6 @@ export const FragranceDetail: React.FC = () => {
                 <span className="text-charcoal-light font-semibold uppercase tracking-wider block">Launch Status:</span>
                 <span className="text-gold font-serif text-sm font-semibold mt-0.5 block">Tamil Nadu Preview</span>
               </div>
-            </div>
-
-            {/* Launch Waitlist Card */}
-            <div className="p-6 rounded-2xl bg-white/80 border border-champagne shadow-luxury space-y-3">
-              <div className="flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-gold">
-                <Calendar className="w-4 h-4 text-gold" />
-                <span>Request Exclusive Launch Preview Allocation</span>
-              </div>
-              <p className="text-xs text-charcoal-light leading-relaxed">
-                Be notified when first distillation batches of {fragrance.name} are bottled for preview in Chennai and Coimbatore.
-              </p>
-
-              {waitlistSubmitted ? (
-                <div className="flex items-center gap-2 p-3 bg-botanical/15 text-botanical-dark rounded-xl text-xs font-medium">
-                  <Check className="w-4 h-4 text-botanical-dark" />
-                  <span>Your allocation request has been registered for {fragrance.name}.</span>
-                </div>
-              ) : (
-                <form onSubmit={handleWaitlistSubmit} className="flex gap-2 pt-1">
-                  <input
-                    type="email"
-                    required
-                    value={waitlistEmail}
-                    onChange={(e) => setWaitlistEmail(e.target.value)}
-                    placeholder="Enter your email"
-                    className="flex-1 px-4 py-2.5 rounded-xl bg-ivory-50 border border-champagne text-xs text-charcoal focus:outline-none focus:border-gold"
-                  />
-                  <button
-                    type="submit"
-                    className="px-5 py-2.5 rounded-xl bg-charcoal text-ivory-100 text-xs font-semibold hover:bg-gold transition-colors shrink-0"
-                  >
-                    Reserve Preview
-                  </button>
-                </form>
-              )}
             </div>
           </Reveal>
         </div>
@@ -297,10 +201,10 @@ export const FragranceDetail: React.FC = () => {
           </div>
           <div className="lg:col-span-4 text-center lg:text-right">
             <Link
-              to="/contact?type=private-label"
+              to="/contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-teal text-pure text-xs uppercase tracking-widest font-semibold hover:bg-brand-emerald transition-colors"
             >
-              <span>Custom Formulation Enquiry</span>
+              <span>Contact Us</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>

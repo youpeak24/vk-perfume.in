@@ -30,8 +30,6 @@ import {
   loadNotFound,
 } from './routes/routeLoaders';
 
-const ChatWidget = lazy(() => import('./components/chat/ChatWidget').then(m => ({ default: m.ChatWidget })));
-
 // Lazy-loaded route pages sharing chunk loaders with route prefetching
 const Home = lazy(() => loadHome().then(m => ({ default: m.Home })));
 const About = lazy(() => loadAbout().then(m => ({ default: m.About })));
@@ -143,9 +141,6 @@ const AppShell: React.FC = () => {
 
       <PageBackgroundLayer />
       <Footer />
-      <Suspense fallback={null}>
-        <ChatWidget />
-      </Suspense>
     </div>
   );
 };

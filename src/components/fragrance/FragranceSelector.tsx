@@ -112,14 +112,6 @@ export const FragranceSelector: React.FC = () => {
                 <p className="text-sm sm:text-base italic font-serif text-gold-dark mt-2">
                   "{activeFragrance.tagline}"
                 </p>
-                <div className="flex items-baseline gap-3 mt-3">
-                  <span className="text-2xl sm:text-3xl font-serif font-semibold text-charcoal tracking-tight">
-                    {activeFragrance.price.formatted}
-                  </span>
-                  <span className="text-xs text-charcoal-light uppercase tracking-wider font-medium">
-                    {activeFragrance.price.volume} • {activeFragrance.concentration.split(' ')[0]}
-                  </span>
-                </div>
               </div>
 
               <p className="text-sm sm:text-base text-charcoal/80 font-light leading-relaxed">
@@ -163,12 +155,6 @@ export const FragranceSelector: React.FC = () => {
                 >
                   <span>Explore Full Olfactive Profile</span>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </Link>
-                <Link
-                  to="/upcoming-launch"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-champagne bg-white text-charcoal text-sm font-medium hover:border-gold hover:text-gold transition-all duration-300"
-                >
-                  <span>Reserve Launch Preview</span>
                 </Link>
               </div>
             </div>

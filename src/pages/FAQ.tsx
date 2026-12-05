@@ -28,7 +28,7 @@ export const FAQ: React.FC = () => {
     <div className="pt-28 pb-24 overflow-hidden bg-ivory-100">
       <SEO
         title="Frequently Asked Questions & Standards"
-        description="Find answers to common questions regarding VK Perfumes' contract manufacturing, private label minimum order quantities, formulation timelines, and Tamil Nadu launch."
+        description="Find answers to common questions regarding VK Perfumes' contract manufacturing, private label services, formulation timelines, and Tamil Nadu launch."
       />
 
       <PageBackground variant="minimal" />
@@ -48,7 +48,7 @@ export const FAQ: React.FC = () => {
         </Reveal>
         <Reveal variant="rise" delay={0.3}>
           <p className="mt-4 text-base sm:text-lg text-charcoal-light font-light max-w-2xl mx-auto leading-relaxed">
-            Clear, verifiable details on our formulation standards, private-label minimum order quantities, and regional distribution policies.
+            Clear, verifiable details on our formulation standards, private-label services, and regional presence.
           </p>
         </Reveal>
 
@@ -122,17 +122,17 @@ export const FAQ: React.FC = () => {
         {/* Still have questions */}
         <div className="mt-14 p-8 rounded-3xl bg-ivory-50 border border-champagne/60 text-center space-y-4">
           <h3 className="text-2xl font-serif font-medium text-charcoal">
-            Have a Specific Formulation or Technical Inquiry?
+            Have a Question About Our Formulation Work?
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-light font-light max-w-lg mx-auto">
-            Our technical compounding team and regulatory directors are available to answer proprietary inquiries directly.
+            Contact details are listed on our contact page.
           </p>
           <div className="pt-2">
             <a
-              href="/contact?type=private-label"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-wider font-semibold hover:bg-gold transition-colors"
             >
-              <span>Contact Laboratory Desk</span>
+              <span>Contact Us</span>
             </a>
           </div>
         </div>

@@ -113,9 +113,6 @@ export const Collections: React.FC = () => {
                     {fragrance.subtitle}
                   </span>
                   <div className="flex items-center gap-2.5">
-                    <span className="text-sm sm:text-base font-serif font-semibold text-charcoal">
-                      {fragrance.price.formatted} <span className="text-[10px] text-charcoal/60 font-sans font-normal">(100ml)</span>
-                    </span>
                     <span
                       className="text-xs font-medium px-3 py-1 rounded-full border"
                       style={{
@@ -177,12 +174,6 @@ export const Collections: React.FC = () => {
                   >
                     <span>View Dedicated Fragrance Experience</span>
                     <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                  <Link
-                    to="/upcoming-launch"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-champagne bg-white text-charcoal text-xs uppercase tracking-widest font-semibold hover:border-gold hover:text-gold transition-colors duration-300"
-                  >
-                    <span>Pre-Launch Allocation</span>
                   </Link>
                 </div>
               </div>

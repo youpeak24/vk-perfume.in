@@ -80,14 +80,11 @@ export const FragranceCard: React.FC<FragranceCardProps> = ({ fragrance, index =
         </div>
       </div>
 
-      {/* Card Footer: Price in Rupees & Explore Link */}
+      {/* Card Footer */}
       <div className="mt-6 pt-4 border-t border-champagne/40 flex items-center justify-between">
         <div className="flex flex-col">
-          <span className="text-lg font-serif font-semibold text-charcoal tracking-tight">
-            {fragrance.price.formatted}
-          </span>
           <span className="text-[10px] text-charcoal/60 uppercase tracking-wider font-medium">
-            100ml • {fragrance.concentration.split(' ')[0]}
+            {fragrance.concentration.split(' ')[0]}
           </span>
         </div>
         <Link

@@ -97,7 +97,7 @@ export const PrivateLabel: React.FC = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {[
-              { num: '01', title: 'Creative Brief & Concept', desc: 'Define fragrance category, mood, target retail price, and launch timeline.' },
+              { num: '01', title: 'Creative Brief & Concept', desc: 'Define fragrance category, mood, audience, and launch timeline.' },
               { num: '02', title: 'Lab Sampling & Accords', desc: 'Receive 3 curated formulation submissions for evaluation and skin testing.' },
               { num: '03', title: 'Packaging Prototyping', desc: 'Approve bottle silkscreening, cap finish, and secondary rigid box proofs.' },
               { num: '04', title: 'Maceration & Bottling', desc: 'Juice matures for 60 days before cleanroom automated bottling and crimping.' },
@@ -113,10 +113,10 @@ export const PrivateLabel: React.FC = () => {
 
           <div className="mt-14 text-center">
             <Link
-              to="/contact?type=private-label"
+              to="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-charcoal text-ivory-100 text-xs uppercase tracking-widest font-semibold hover:bg-gold transition-colors duration-300 shadow-luxury"
             >
-              <span>Submit Your Private Label Brief</span>
+              <span>Contact Us</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
